@@ -1,0 +1,34 @@
+.calc-container{
+    border: 2px solid black;
+    width:25vw;
+    height: auto;
+}
+.calc-container input{
+    width:24.5vw;
+    height:9vh;
+    font-size: xx-large;
+}
+.operators{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+}
+.operators button{
+    height:5vh;
+    background-color: lightblue;
+}
+.functions{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+}
+.functions button{
+    height:7vh;
+    background-color: lightblue;
+}
+.dot{
+    font-size: large;
+}
+article{
+    display: flex;
+    justify-content: center;
+    
+}
